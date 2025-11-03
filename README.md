@@ -1,6 +1,6 @@
 # Profil Kartı Uygulaması - Lab 6
 
-**Öğrenci Numarası:** [24040495]  
+**Öğrenci Numarası:** [240404925]  
 **Öğrenci Adı:** [Amirali Daneshvar]
 
 ## Proje Açıklaması
